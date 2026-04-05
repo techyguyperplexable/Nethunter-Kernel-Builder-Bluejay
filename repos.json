@@ -1,11 +1,11 @@
 [  {
     "kernelSource": {
-      "name": "gta4xl",
-      "repo": "https://github.com/LineageOS/android_kernel_samsung_gta4xl",
-      "branch": "lineage-22.1",
-      "device": "exynos9611-gta4xl"
+      "name": "Tensor101 NetHunter",
+      "repo": "https://github.com/gs-bluraviole/android_kernel_google_gs101/kernel/configs/",
+      "branch": "android-gs-raviole-6.1-android15-qpr2",
+      "device": "bluejay"
     },
-    "withKernelSU": false,
+    "withKernelSU": true,
     "toolchains": [
       {
         "repo": "https://android.googlesource.com/platform/prebuilts/gas/linux-x86",
